@@ -954,6 +954,11 @@
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/10099",
     "utilizesAi": false
   },
+  "BSO": {
+    "id": 14787,
+    "url": "https://www.nexusmods.com/bladeandsorcery/mods/14787",
+    "utilizesAi": true
+  },
   "Bullseye": {
     "id": 14162,
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/14162",
@@ -6597,6 +6602,11 @@
   "Suits\u0026Dresses": {
     "id": 15007,
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/15007",
+    "utilizesAi": true
+  },
+  "Sukuna": {
+    "id": 15686,
+    "url": "https://www.nexusmods.com/bladeandsorcery/mods/15686",
     "utilizesAi": true
   },
   "Sukuna\u0027s Finger": {
