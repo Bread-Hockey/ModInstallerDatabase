@@ -5204,6 +5204,11 @@
     "url": "https://www.nexusmods.com/bladeandsorcerynomad/mods/923",
     "utilizesAi": false
   },
+  "LCBHongLu": {
+    "id": 4520,
+    "url": "https://www.nexusmods.com/bladeandsorcerynomad/mods/4520",
+    "utilizesAi": false
+  },
   "Le Page target pistol": {
     "id": 4178,
     "url": "https://www.nexusmods.com/bladeandsorcerynomad/mods/4178",
@@ -9577,6 +9582,11 @@
   "WarningSignNomad": {
     "id": 204,
     "url": "https://www.nexusmods.com/bladeandsorcerynomad/mods/204",
+    "utilizesAi": false
+  },
+  "Warp": {
+    "id": 4828,
+    "url": "https://www.nexusmods.com/bladeandsorcerynomad/mods/4828",
     "utilizesAi": false
   },
   "Wastelander\u0027s Shotgun": {
