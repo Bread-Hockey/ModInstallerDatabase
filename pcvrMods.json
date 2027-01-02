@@ -5004,6 +5004,11 @@
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/12165",
     "utilizesAi": false
   },
+  "Norguldar": {
+    "id": 12204,
+    "url": "https://www.nexusmods.com/bladeandsorcery/mods/12204",
+    "utilizesAi": false
+  },
   "NoSurrender": {
     "id": 13041,
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/13041",
@@ -7587,6 +7592,11 @@
   "Wado Ichimonji": {
     "id": 12438,
     "url": "https://www.nexusmods.com/bladeandsorcery/mods/12438",
+    "utilizesAi": false
+  },
+  "WakazashiCaneSword": {
+    "id": 10569,
+    "url": "https://www.nexusmods.com/bladeandsorcery/mods/10569",
     "utilizesAi": false
   },
   "Walkman": {
